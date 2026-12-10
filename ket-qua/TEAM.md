@@ -1,7 +1,7 @@
 # TEAM · Day 24
 
 - Mã nhóm: 40
-- Lớp: 
+- Lớp: L2
 
 Dùng bí danh hoặc mã vai. Điền lịch theo từng vòng. T là tác giả, K1 và K2 là hai người kiểm khác nhau.
 

@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f16,F-L1-01,sach,,,,,R-N40-02,Quet toan bo cum diem <=50 m tren s01f16 (11 hop hien co); khong thay vat thieu E5,Ngan,Hanh,Khung thua diem da kiem cheo sach
+L2,s04f45,F-L2-01,sach,,,,,R-N40-02,Quet toan bo cum diem <=50 m tren s04f45 (11 hop hien co); khong thay vat thieu E5,Hanh,Hanh,Khung thua diem da kiem cheo sach
+L3,s02f43,F-L3-01,sach,,,,,R-N40-02,Quet toan bo cum diem <=50 m tren s02f43 (5 hop hien co); khong thay vat thieu E5,Hai,Hanh,Khung thua diem da kiem cheo sach
+L4,s03f40,F-L4-01,sach,,,,,R-N40-02,Quet toan bo cum diem <=50 m tren s03f40 (8 hop hien co); khong thay vat thieu E5,Tuan,Hanh,Khung thua diem da kiem cheo sach
+L5,s03f41,F-L5-01,sach,,,,,R-N40-02,Quet toan bo cum diem <=50 m tren s03f41 (13 hop hien co); khong thay vat thieu E5,Trang,Hanh,Khung thua diem da kiem cheo sach

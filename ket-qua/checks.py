@@ -49,8 +49,12 @@ class Context:
             return None
         return ground
 
-    def size_range(self, cls):
-        return tuple((low * 0.85, high * 1.15) for low, high in SIZES[cls])
+    def size_range(self, cls, dist=None):
+        if dist is not None and dist <= 30.0:
+            tol = 0.05 if cls in VEHICLE_CLASSES else 0.10
+        else:
+            tol = 0.15
+        return tuple((low * (1.0 - tol), high * (1.0 + tol)) for low, high in SIZES[cls])
 
     def neighbors(self, box, radius):
         return [other for other in self.boxes if other["id"] != box["id"]
@@ -111,7 +115,8 @@ def rule_day(box, ctx):
 
 
 def rule_size(box, ctx):
-    bounds = ctx.size_range(box["cls"])
+    dist = math.hypot(box["x"], box["y"])
+    bounds = ctx.size_range(box["cls"], dist=dist)
     return ["E3"] if any(not low <= box[axis] <= high
                           for axis, (low, high) in zip(("l", "w", "h"), bounds)) else []
 

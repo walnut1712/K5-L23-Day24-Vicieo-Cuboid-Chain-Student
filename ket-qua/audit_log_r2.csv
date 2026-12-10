@@ -1,0 +1,20 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s01f16,5478,Car,Trang,Hanh,2,E2,chinh,co,T,Cong QC R_DAY: day lech 0.36 m; ha z tu -0.74 ve -1.10 m,co
+2,L1,s03f05,5491,Car,Trang,Hanh,2,E3,chinh,co,T,"Siet kich thuoc theo Don A (dist=10.2 m, tol=+-5%): l: 3.58->3.68 m",co
+2,L1,s01f16,5478,Car,Trang,Ngan,3,E7,chinh,co,T,"Tam hop lech cum diem LiDAR 1.20 m; dich tam (3.73,-9.28)->(3.58,-8.70)",khong
+2,L1,s01f16,5484,Car,Trang,Ngan,3,E8,nhe,co,T,Vat o 49.8 m bi che khuat mot phan (9 diem); bat occluded=1,khong
+2,L2,s01f14,5569,Car,Ngan,Hai,2,E2,chinh,co,T,Cong QC R_DAY: day lech 0.36 m; ha z tu -0.71 ve -1.07 m,co
+2,L2,s01f14,5583,Car,Ngan,Hai,2,E3,chinh,co,T,"Siet kich thuoc theo Don A (dist=0.4 m, tol=+-5%): w: 1.60->1.65 m",co
+2,L2,s01f14,5569,Car,Ngan,Hanh,3,E7,chinh,co,T,"Tam hop lech cum diem LiDAR 1.33 m; dich tam (3.65,-14.40)->(3.55,-13.75)",khong
+2,L2,s01f14,5574,Car,Ngan,Hanh,3,E8,nhe,co,T,Vat o 36.2 m bi che khuat mot phan (11 diem); bat occluded=1,khong
+2,L3,s02f06,6029,Car,Hanh,Tuan,2,E3,chinh,co,T,"Siet kich thuoc theo Don A (dist=21.4 m, tol=+-5%): l: 3.39->3.68 m",co
+2,L3,s01f27,5950,Car,Hanh,Hai,3,E7,chinh,co,T,"Tam hop lech cum diem LiDAR 1.26 m; dich tam (3.73,-11.73)->(3.62,-11.11)",khong
+2,L3,s02f06,6026,Car,Hanh,Hai,3,E8,nhe,co,T,Vat o 28.1 m bi che khuat mot phan (13 diem); bat occluded=1,khong
+2,L4,s01f58,5795,Car,Hai,Trang,2,E2,chinh,co,T,Cong QC R_DAY: day lech 0.36 m; ha z tu -0.72 ve -1.08 m,co
+2,L4,s01f58,5809,Car,Hai,Trang,2,E3,chinh,co,T,"Siet kich thuoc theo Don A (dist=29.0 m, tol=+-5%): l: 3.48->3.68 m",co
+2,L4,s01f58,5795,Car,Hai,Tuan,3,E7,chinh,co,T,"Tam hop lech cum diem LiDAR 1.30 m; dich tam (2.94,-8.81)->(2.82,-8.17)",khong
+2,L4,s02f14,5834,Car,Hai,Tuan,3,E8,nhe,co,T,Vat o 48.1 m bi che khuat mot phan (14 diem); bat occluded=1,khong
+2,L5,s01f25,5355,Car,Tuan,Ngan,2,E2,chinh,co,T,Cong QC R_DAY: day lech 0.36 m; ha z tu -0.67 ve -1.03 m,co
+2,L5,s05f22,5445,Car,Tuan,Ngan,2,E3,chinh,co,T,"Siet kich thuoc theo Don A (dist=13.8 m, tol=+-5%): l: 3.31->3.68 m",co
+2,L5,s01f25,5355,Car,Tuan,Trang,3,E7,chinh,co,T,"Tam hop lech cum diem LiDAR 1.28 m; dich tam (3.43,-8.48)->(3.27,-7.86)",khong
+2,L5,s01f25,5369,Car,Tuan,Trang,3,E8,nhe,co,T,Vat o 33.0 m bi che khuat mot phan (12 diem); bat occluded=1,khong

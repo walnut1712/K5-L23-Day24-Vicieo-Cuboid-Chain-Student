@@ -24,3 +24,9 @@
 | Hanh | Windows | QA Lead (`qc5.csv`, `qc5-frames.csv`, `decision.md` / `qc5.pdf`) |
 | Hai | macOS (MacBook) | Script Lead (`checks.py`, `script_eval`, `bev_viz`, `script_report.md`) |
 | Tuan | Windows | Ops & Submission Lead (`session.md`, `schedule*.csv`, `labkit`, `gold_report.md`, `present.pdf`) |
+
+## Cập nhật Vòng 2 (`ket-qua/schedule_r2.csv`) & Đơn đổi yêu cầu
+
+- **Đơn đổi yêu cầu áp dụng (16:25):** **Đơn A** — Siết phạm vi trọng tâm xuống `<= 30 m`, dung sai kích thước `±5%` (`Car, Truck, Bus`) và `±10%` (`Pedestrian, Cyclist`).
+- **Thay đổi lịch chuyền Vòng 2 (`--round 2`):** Giữ nguyên Tác giả và 6 frame mỗi phần, đổi chỗ `K1 ↔ K2` (`L1`: Trang→Hanh→Ngan; `L2`: Ngan→Hai→Hanh; `L3`: Hanh→Tuan→Hai; `L4`: Hai→Trang→Tuan; `L5`: Tuan→Ngan→Trang).
+

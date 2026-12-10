@@ -1,0 +1,88 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f16,5487,Car,Trang,Ngan,2,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L1,s03f05,5498,Car,Trang,Ngan,2,E2,chinh,co,T,Day hop chim duoi mat duong 0.33 m o view Side; ha z tu -1.28 ve -0.95 m
+1,L1,s03f05,5503,Cyclist,Trang,Ngan,2,E2,chinh,co,T,Day hop chim duoi mat duong 0.32 m o view Side; ha z tu -1.04 ve -0.72 m
+1,L1,s03f24,5508,Car,Trang,Ngan,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 88.6 do; xoay yaw ve 6.23 rad
+1,L1,s03f24,5512,Cyclist,Trang,Ngan,2,E2,chinh,co,PL,Day hop chim duoi mat duong 0.54 m o view Side; ha z tu -1.24 ve -0.71 m
+1,L1,s04f54,5529,Car,Trang,Ngan,2,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L1,s04f54,5530,Car,Trang,Ngan,2,E2,chinh,co,T,Day hop cao hon mat duong 0.39 m o view Side; ha z tu -0.68 ve -1.07 m
+1,L1,s04f54,5530,Car,Trang,Ngan,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 71.1 do; xoay yaw ve 5.90 rad
+1,L1,s01f16,5478,Car,Trang,Hanh,3,E2,chinh,co,K1,Day hop cao hon mat duong 0.50 m o view Side; ha z tu -0.60 ve -1.10 m
+1,L1,s01f16,5485,Car,Trang,Hanh,3,E2,chinh,co,T,Day hop cao hon mat duong 0.66 m o view Side; ha z tu -0.18 ve -0.83 m
+1,L1,s04f54,5530,Car,Trang,Hanh,3,E6,chinh,co,T,"Hop chi co 2 diem LiDAR (< 5 diem), xoa hop ma"
+1,L2,s02f05,5599,Car,Ngan,Hanh,2,E2,chinh,co,T,Day hop cao hon mat duong 0.67 m o view Side; ha z tu -0.00 ve -0.67 m
+1,L2,s02f05,5603,Car,Ngan,Hanh,2,E2,chinh,co,T,Day hop cao hon mat duong 0.53 m o view Side; ha z tu -0.35 ve -0.88 m
+1,L2,s02f05,5604,Pedestrian,Ngan,Hanh,2,E6,chinh,co,PL,"Hop chi co 2 diem LiDAR (< 5 diem), xoa hop ma"
+1,L2,s02f45,5612,Car,Ngan,Hanh,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 82.2 do; xoay yaw ve 3.24 rad
+1,L2,s02f45,5613,Car,Ngan,Hanh,2,E2,chinh,co,T,Day hop cao hon mat duong 0.44 m o view Side; ha z tu -1.02 ve -1.46 m
+1,L2,s02f45,5617,Pedestrian,Ngan,Hanh,2,E3,chinh,co,T,Kich thuoc vuot nguong Bang 4.3; chinh l: 1.14->0.98 m
+1,L2,s02f45,5626,Car,Ngan,Hanh,2,E2,chinh,co,T,Day hop cao hon mat duong 0.62 m o view Side; ha z tu -1.09 ve -1.71 m
+1,L2,s03f21,5648,Car,Ngan,Hanh,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 42.4 do; xoay yaw ve 5.07 rad
+1,L2,s03f21,5649,Car,Ngan,Hanh,2,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L2,s03f21,5652,Car,Ngan,Hanh,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 86.1 do; xoay yaw ve 6.21 rad
+1,L2,s01f14,5569,Car,Ngan,Hai,3,E2,chinh,co,K1,Day hop cao hon mat duong 0.48 m o view Side; ha z tu -0.60 ve -1.07 m
+1,L2,s01f14,5579,Car,Ngan,Hai,3,E2,chinh,co,T,Day hop cao hon mat duong 0.65 m o view Side; ha z tu -0.32 ve -0.97 m
+1,L2,s01f14,5583,Car,Ngan,Hai,3,E2,chinh,co,T,Day hop cao hon mat duong 0.40 m o view Side; ha z tu -0.65 ve -1.05 m
+1,L2,s02f45,5612,Car,Ngan,Hai,3,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 47.7 do; xoay yaw ve 4.07 rad
+1,L2,s03f21,5652,Car,Ngan,Hai,3,E6,chinh,co,PL,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L3,s01f27,5950,Car,Hanh,Tuan,3,E2,chinh,co,K1,Day hop cao hon mat duong 0.55 m o view Side; ha z tu -0.62 ve -1.17 m
+1,L3,s01f27,5964,Car,Hanh,Tuan,3,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 32.7 do; xoay yaw ve 3.41 rad
+1,L3,s02f06,6026,Car,Hanh,Tuan,3,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 48.0 do; xoay yaw ve 5.66 rad
+1,L4,s01f58,5805,Pedestrian,Hai,Tuan,2,E3,chinh,co,T,Kich thuoc vuot nguong Bang 4.3; chinh l: 1.25->0.98 m
+1,L4,s02f14,5821,Car,Hai,Tuan,2,E2,chinh,co,T,Day hop cao hon mat duong 0.30 m o view Side; ha z tu -0.80 ve -1.10 m
+1,L4,s02f14,5826,Car,Hai,Tuan,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 70.9 do; xoay yaw ve 3.18 rad
+1,L4,s02f30,5843,Car,Hai,Tuan,2,E2,chinh,co,T,Day hop cao hon mat duong 0.32 m o view Side; ha z tu -1.08 ve -1.40 m
+1,L4,s02f30,5844,Car,Hai,Tuan,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 31.9 do; xoay yaw ve 5.34 rad
+1,L4,s02f30,5847,Car,Hai,Tuan,2,E6,chinh,co,T,"Hop chi co 1 diem LiDAR (< 5 diem), xoa hop ma"
+1,L4,s02f30,5850,Car,Hai,Tuan,2,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L4,s03f08,5855,Car,Hai,Tuan,2,E2,chinh,co,T,Day hop cao hon mat duong 0.47 m o view Side; ha z tu -0.45 ve -0.93 m
+1,L4,s03f08,5863,Car,Hai,Tuan,2,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L4,s03f40,5875,Cyclist,Hai,Tuan,2,E2,chinh,co,T,Day hop cao hon mat duong 0.38 m o view Side; ha z tu -0.06 ve -0.45 m
+1,L4,s01f58,5795,Car,Hai,Trang,3,E2,chinh,co,K1,Day hop cao hon mat duong 0.50 m o view Side; ha z tu -0.58 ve -1.08 m
+1,L4,s01f58,5804,Car,Hai,Trang,3,E2,chinh,co,PL,Day hop chim duoi mat duong 0.87 m o view Side; ha z tu -1.99 ve -1.11 m
+1,L4,s01f58,5804,Car,Hai,Trang,3,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 84.7 do; xoay yaw ve 4.62 rad
+1,L5,s01f25,5369,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.60 m o view Side; ha z tu -0.91 ve -1.51 m
+1,L5,s01f25,5372,Car,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.45 m o view Side; ha z tu -0.54 ve -0.99 m
+1,L5,s01f25,5373,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.58 m o view Side; ha z tu -0.13 ve -0.71 m
+1,L5,s01f25,5376,Car,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.61 m o view Side; ha z tu -0.17 ve -0.78 m
+1,L5,s01f25,5376,Car,Tuan,Trang,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 83.6 do; xoay yaw ve 6.17 rad
+1,L5,s01f25,5377,Cyclist,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.36 m o view Side; ha z tu -0.44 ve -0.79 m
+1,L5,s01f49,5389,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 45.5 do; xoay yaw ve 4.02 rad
+1,L5,s01f49,5397,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.37 m o view Side; ha z tu -0.73 ve -1.10 m
+1,L5,s03f41,5410,Cyclist,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.66 m o view Side; ha z tu -0.21 ve -0.86 m
+1,L5,s03f41,5412,Cyclist,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.77 m o view Side; ha z tu -0.09 ve -0.86 m
+1,L5,s03f41,5413,Cyclist,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.83 m o view Side; ha z tu 0.29 ve -0.54 m
+1,L5,s04f28,5421,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.31 m o view Side; ha z tu -0.61 ve -0.92 m
+1,L5,s04f28,5421,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 39.4 do; xoay yaw ve 5.48 rad
+1,L5,s04f28,5426,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.32 m o view Side; ha z tu -0.78 ve -1.10 m
+1,L5,s04f28,5428,Car,Tuan,Trang,2,E6,chinh,co,PL,"Cum diem trong hop chi nam sat mat dat (< 3 diem > ground+0.25 m), xoa hop ma"
+1,L5,s04f28,5430,Car,Tuan,Trang,2,E6,chinh,co,T,"Cum diem trong hop chi nam sat mat dat (< 3 diem > ground+0.25 m), xoa hop ma"
+1,L5,s05f22,5440,Cyclist,Tuan,Trang,2,E2,chinh,co,PL,Day hop chim duoi mat duong 0.42 m o view Side; ha z tu -1.40 ve -0.99 m
+1,L5,s05f22,5441,Cyclist,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.36 m o view Side; ha z tu -0.22 ve -0.57 m
+1,L5,s05f22,5442,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 68.8 do; xoay yaw ve 4.87 rad
+1,L5,s05f22,5444,Car,Tuan,Trang,2,E3,chinh,co,PL,Kich thuoc vuot nguong Bang 4.3; chinh l: 2.58->3.39 m
+1,L5,s05f22,5444,Car,Tuan,Trang,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 83.8 do; xoay yaw ve 4.93 rad
+1,L5,s05f22,5447,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.37 m o view Side; ha z tu -0.67 ve -1.04 m
+1,L5,s05f22,5448,Cyclist,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.59 m o view Side; ha z tu -0.35 ve -0.94 m
+1,L5,s05f22,5451,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 73.4 do; xoay yaw ve 4.64 rad
+1,L5,s05f27,5457,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.33 m o view Side; ha z tu -0.93 ve -1.26 m
+1,L5,s05f27,5464,Car,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.31 m o view Side; ha z tu 0.06 ve -0.24 m
+1,L5,s05f27,5469,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.44 m o view Side; ha z tu -0.52 ve -0.95 m
+1,L5,s05f27,5469,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 88.1 do; xoay yaw ve 4.61 rad
+1,L5,s05f27,5470,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop chim duoi mat duong 0.36 m o view Side; ha z tu -1.43 ve -1.07 m
+1,L5,s05f27,5471,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 69.2 do; xoay yaw ve 5.99 rad
+1,L5,s05f27,5472,Car,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.37 m o view Side; ha z tu -0.16 ve -0.53 m
+1,L5,s05f27,5472,Car,Tuan,Trang,2,E1,chinh,co,PL,Yaw lech truc cum diem LiDAR 60.0 do; xoay yaw ve 5.00 rad
+1,L5,s05f27,5473,Car,Tuan,Trang,2,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 67.3 do; xoay yaw ve 1.67 rad
+1,L5,s05f27,5474,Car,Tuan,Trang,2,E6,chinh,co,T,"Cum diem trong hop chi nam sat mat dat (< 3 diem > ground+0.25 m), xoa hop ma"
+1,L5,s05f27,5475,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop cao hon mat duong 0.61 m o view Side; ha z tu 0.44 ve -0.17 m
+1,L5,s05f27,5476,Car,Tuan,Trang,2,E2,chinh,co,PL,Day hop cao hon mat duong 0.57 m o view Side; ha z tu 0.24 ve -0.32 m
+1,L5,s05f27,5477,Car,Tuan,Trang,2,E2,chinh,co,T,Day hop chim duoi mat duong 0.42 m o view Side; ha z tu -1.86 ve -1.44 m
+1,L5,s01f25,5355,Car,Tuan,Ngan,3,E2,chinh,co,K1,Day hop cao hon mat duong 0.56 m o view Side; ha z tu -0.47 ve -1.03 m
+1,L5,s01f25,5363,Car,Tuan,Ngan,3,E2,chinh,co,T,Day hop cao hon mat duong 0.42 m o view Side; ha z tu -0.77 ve -1.19 m
+1,L5,s01f25,5366,Car,Tuan,Ngan,3,E1,chinh,co,T,Yaw lech truc cum diem LiDAR 88.4 do; xoay yaw ve 4.74 rad
+1,L5,s01f25,5376,Car,Tuan,Ngan,3,E6,chinh,co,PL,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L5,s05f22,5442,Car,Tuan,Ngan,3,E6,chinh,co,T,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L5,s05f22,5444,Car,Tuan,Ngan,3,E6,chinh,co,PL,"Hop chi co 0 diem LiDAR (< 5 diem), xoa hop ma"
+1,L5,s05f27,5469,Car,Tuan,Ngan,3,E6,chinh,co,T,"Cum diem trong hop chi nam sat mat dat (< 3 diem > ground+0.25 m), xoa hop ma"
+1,L5,s05f27,5471,Car,Tuan,Ngan,3,E6,chinh,co,T,"Hop chi co 2 diem LiDAR (< 5 diem), xoa hop ma"

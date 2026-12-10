@@ -9,11 +9,11 @@
 
 | Phần việc | 6 frames được giao | Tác giả (T) | K1 vòng 1 | K2 vòng 1 | Máy chứa task CVAT |
 | --- | --- | --- | --- | --- | --- |
-| L1 | `s04f54 s05f56 s05f28 s01f16 s03f05 s03f24` | Trang | Ngan | Hanh | MacBook (Trang) |
-| L2 | `s02f45 s02f05 s03f58 s03f21 s04f45 s01f14` | Ngan | Hanh | Hai | Windows (Ngan) |
-| L3 | `s05f30 s02f06 s01f30 s02f43 s04f55 s01f27` | Hanh | Hai | Tuan | Windows (Hanh) |
-| L4 | `s02f30 s03f40 s01f58 s03f08 s03f46 s02f14` | Hai | Tuan | Trang | MacBook (Hai) |
-| L5 | `s05f22 s05f27 s01f49 s04f28 s01f25 s03f41` | Tuan | Trang | Ngan | Windows (Tuan) |
+| L1 | `s04f54 s05f56 s05f28 s01f16 s03f05 s03f24` | Trang | Ngan | Hanh | MacBook (Trang) · Task ID: `47` |
+| L2 | `s02f45 s02f05 s03f58 s03f21 s04f45 s01f14` | Ngan | Hanh | Hai | Windows (Ngan) · Task ID: `48` |
+| L3 | `s05f30 s02f06 s01f30 s02f43 s04f55 s01f27` | Hanh | Hai | Tuan | Windows (Hanh) · Task ID: `49` |
+| L4 | `s02f30 s03f40 s01f58 s03f08 s03f46 s02f14` | Hai | Tuan | Trang | MacBook (Hai) · Task ID: `50` |
+| L5 | `s05f22 s05f27 s01f49 s04f28 s01f25 s03f41` | Tuan | Trang | Ngan | Windows (Tuan) · Task ID: `46` |
 
 ## Vai phụ trách cố định cả buổi
 
